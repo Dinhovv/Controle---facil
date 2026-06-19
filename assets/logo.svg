@@ -1,0 +1,9 @@
+<svg width="220" height="70" viewBox="0 0 220 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="54" height="54" rx="12" fill="#EAF6FF" stroke="#2563EB" stroke-width="4"/>
+  <path d="M16 42L27 31L36 38L48 20" stroke="#2563EB" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 47H50" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+  <path d="M23 47V37M33 47V30M43 47V24" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+  <text x="68" y="33" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#0F172A">Controle</text>
+  <text x="165" y="33" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#2563EB">Fácil</text>
+  <text x="69" y="49" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="7" fill="#64748B">SEU DINHEIRO, SEMPRE SOB CONTROLE</text>
+</svg>
